@@ -47,27 +47,27 @@ Do not open `index.html` by double-clicking it: the Vite server is required.
 ## Project structure
 ```
 book-search/
-├─ public/                          static files (favicon)
+├─ public/                           static files (favicon)
 ├─ src/
-│  ├─ CSS/                          styles 
+│  ├─ CSS/                           styles 
 │  │  └─ style.css
-│  └─ JS/                           ES modules and unit tests 
-│     ├─ main.js         		         startup and interface
-│     ├─ scene.js        		         room in 3D
-│     ├─ sky.js          		         sky
-│     ├─ bookService.js  		         analytics service
-│     ├─ openLibraryRepository.js 	 Repository
-│     ├─ bookLayout.js       		     book characteristics
-│     ├─ traslations.js 		          translations into the 5 languages 
-│     ├─ quotes.js			               pictures phrases
-│     ├─ favorites.js			            favorites list
-│     └─ *.test.js       		         unit tests
-├─ tests/                           integration tests
-├─ .github/workflows/               automatic deployment to GitHub Pages
-├─ .gitignore                       files Git must not track
-├─ index.html                       entry point
-├─ package.json                     scripts and dependencies
-└─ vite.config.js                   Vite and Vitest configuration
+│  └─ JS/                            ES modules and unit tests 
+│     ├─ main.js         		          startup and interface
+│     ├─ scene.js        		          room in 3D
+│     ├─ sky.js          		          sky
+│     ├─ bookService.js  		          analytics service
+│     ├─ openLibraryRepository.js 	  Repository
+│     ├─ bookLayout.js       		      book characteristics
+│     ├─ traslations.js 		           translations into the 5 languages 
+│     ├─ quotes.js			                pictures phrases
+│     ├─ favorites.js			             favorites list
+│     └─ *.test.js       		          unit tests
+├─ tests/                            integration tests
+├─ .github/workflows/                automatic deployment to GitHub Pages
+├─ .gitignore                        files Git must not track
+├─ index.html                        entry point
+├─ package.json                      scripts and dependencies
+└─ vite.config.js                    Vite and Vitest configuration
 ```
 
 
