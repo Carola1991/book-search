@@ -52,16 +52,16 @@ book-search/
 │  ├─ CSS/                           styles 
 │  │  └─ style.css
 │  └─ JS/                            ES modules and unit tests 
-│     ├─ main.js         		          startup and interface
-│     ├─ scene.js        		          room in 3D
-│     ├─ sky.js          		          sky
-│     ├─ bookService.js  		          analytics service
-│     ├─ openLibraryRepository.js 	  Repository
-│     ├─ bookLayout.js       		      book characteristics
-│     ├─ traslations.js 		           translations into the 5 languages 
-│     ├─ quotes.js			                pictures phrases
-│     ├─ favorites.js			             favorites list
-│     └─ *.test.js       		          unit tests
+│     ├─ main.js                     startup and interface
+│     ├─ scene.js                    room in 3D
+│     ├─ sky.js                      sky
+│     ├─ bookService.js              analytics service
+│     ├─ openLibraryRepository.js    Repository
+│     ├─ bookLayout.js               book characteristics
+│     ├─ traslations.js              translations into the 5 languages 
+│     ├─ quotes.js	             pictures phrases
+│     ├─ favorites.js	             favorites list
+│     └─ *.test.js                   unit tests
 ├─ tests/                            integration tests
 ├─ .github/workflows/                automatic deployment to GitHub Pages
 ├─ .gitignore                        files Git must not track
