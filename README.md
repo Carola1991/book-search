@@ -58,7 +58,7 @@ book-search/
 │     ├─ bookService.js              analytics service
 │     ├─ openLibraryRepository.js    Repository
 │     ├─ bookLayout.js               book characteristics
-│     ├─ traslations.js              translations into the 5 languages 
+│     ├─ translations.js             translations into the 5 languages 
 │     ├─ quotes.js	             pictures phrases
 │     ├─ favorites.js	             favorites list
 │     └─ *.test.js                   unit tests
